@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context antiResourceLocking="false" privileged="true">
+    <!-- Configuración básica sin restricciones de seguridad -->
+    <Manager pathname="" />
+
+    <!-- Configuración de recursos -->
+    <Resources cachingAllowed="true" cacheMaxSize="100000" />
+
+    <!-- Configuración de sesiones -->
+    <SessionIdGenerator className="org.apache.catalina.util.StandardSessionIdGenerator" />
+</Context>
