@@ -257,8 +257,32 @@
 			</a>
 		</div>
 
-		<!-- Incluir scripts de plantilla -->
-		<%@include file="jsplantilla.jsp" %>
+		<!-- basic scripts -->
+		<!--[if !IE]> -->
+		<script src="assets/js/jquery-2.1.4.min.js"></script>
+		<!-- <![endif]-->
+
+		<!--[if IE]>
+		<script src="assets/js/jquery-1.11.3.min.js"></script>
+		<![endif]-->
+		<script type="text/javascript">
+			if('ontouchstart' in document.documentElement) document.write("<script src='assets/js/jquery.mobile.custom.min.js'>"+"<"+"/script>");
+		</script>
+		<script src="assets/js/bootstrap.min.js"></script>
+
+		<!-- page specific plugin scripts -->
+		<script src="${ctx}/assets/js/jquery.dataTables.min.js"></script>
+		<script src="${ctx}/assets/js/jquery.dataTables.bootstrap.min.js"></script>
+		<script src="${ctx}/assets/js/dataTables.buttons.min.js"></script>
+		<script src="${ctx}/assets/js/buttons.flash.min.js"></script>
+		<script src="${ctx}/assets/js/buttons.html5.min.js"></script>
+		<script src="${ctx}/assets/js/buttons.print.min.js"></script>
+		<script src="${ctx}/assets/js/buttons.colVis.min.js"></script>
+		<script src="${ctx}/assets/js/dataTables.select.min.js"></script>
+
+		<!-- ace scripts -->
+		<script src="${ctx}/assets/js/ace-elements.min.js"></script>
+		<script src="${ctx}/assets/js/ace.min.js"></script>
 
 		<script type="text/javascript">
 			jQuery(function($) {
